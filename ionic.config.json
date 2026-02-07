@@ -1,0 +1,7 @@
+{
+  "name": "mi-practica-app",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
